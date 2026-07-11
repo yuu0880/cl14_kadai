@@ -1,0 +1,94 @@
+/*背景画像の設定(一番奥）*/
+body{
+  margin: 0;
+  height: 100vh;
+  background-image: url('bg0.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+/*背景画像の設定(２つ目）*/
+body::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('bg1.png');
+  background-size: cover;
+  background-position: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+
+/*文字の箱*/
+.text-box{
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: rgba(255,255,255,0.4);
+  padding: 30px 45px;
+  color: #b03a42;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.text-box h2{
+  font-size: 36px;
+  margin: 0 0 12px 0;
+}
+
+.text-box p {
+  font-size: 26px;
+  margin: 0;
+}
+
+/*窓の範囲に合わせた透明な箱*/
+.indoor-space{
+  position: absolute;
+  top: 36%;
+  left: 34%;
+  width: 63%;
+  height: 26%;
+  z-index: 3;
+  overflow: hidden;
+}
+
+/*蝶々の基本設定*/
+.butterfly{
+  position: absolute;
+  background-image: url('butterfly.gif');
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 100px;
+  height: 100px;
+  z-index: 5;
+  cursor: pointer;
+}
+
+/*蝶々の場所*/
+.bf1{ top: 70%; left: 15%; }
+.bf2{ top: 60%; left: 45%; }
+.bf3{ top: 75%; left: 70%; }
+
+/*謎の生物の基本設定*/
+.creature{
+  position: absolute;
+  background-image: url('foo.gif');
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 60px;
+  height: 60px;
+  z-index: 5;
+  cursor: pointer;
+}
+
+/*謎の生物の場所*/
+.c1{ top: 38%; left: 23%; }
+.c2{ top: 55%; left: 23%; }
+.c3{ top: 56%; left: 40%; }
+.c4{ top: 43%; left: 57%; }
+.c5{ top: 53%; left: 75%; }
